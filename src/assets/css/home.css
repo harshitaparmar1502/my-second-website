@@ -225,7 +225,7 @@
     padding-right: 1.5rem;
   }
   span.text.one {
-    padding: 0;
+    padding: 0 !important;
 }
 }
 
